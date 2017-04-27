@@ -74,5 +74,3 @@
                 - Column E lists the county for which it was altered
        * Outputs
             * Tab: REMI_Simulation outputs 
-
-![ARC Logo](http://www.stormthewatershed.com/assets/img/arc-logo.png)
